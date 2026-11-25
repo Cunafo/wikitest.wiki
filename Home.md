@@ -1,0 +1,1 @@
+Dieses Wiki gehört zum Repository wikitest. Hier zeige ich meinen Beispielcode und mein Bild aus dem Gist.
